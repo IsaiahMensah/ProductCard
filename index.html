@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Name | YourBrand</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">YourBrand</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="container">
+        <!-- Product Section -->
+        <section class="product-section">
+            <div class="product-images">
+                <img src="./images/images.jpeg" alt="Product Image" class="main-image">
+                <div class="thumbnail-container">
+                    <img src="./images/images.jpeg" alt="Thumbnail 1" class="thumbnail">
+                    <img src="./images/JBL-PartyBox-Stage-320-Speaker.jpg" alt="Thumbnail 2" class="thumbnail">
+                    <img src="./images/LG-RNC9-XBOOM.webp" alt="Thumbnail 3" class="thumbnail">
+                    <img src="./images/LG-RNC9-XBOOM.webp" alt="Thumbnail 4" class="thumbnail">
+                </div>
+            </div>
+            
+            <div class="product-info">
+                <h1 class="product-title">Premium Wireless Headphones</h1>
+                <div class="product-price">$199.99</div>
+                <div class="product-rating">
+                    <div class="stars">★★★★★</div>
+                    <span class="review-count">(42 reviews)</span>
+                </div>
+                <p class="product-description">
+                    Experience crystal-clear sound with our premium wireless headphones. Featuring noise cancellation, 30-hour battery life, and ultra-comfortable ear cushions. Perfect for music lovers and professionals alike. Bluetooth 5.0 connectivity ensures stable pairing with all your devices. Includes carrying case and USB-C charging cable.
+                </p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </section>
+        
+        <!-- Additional Info Section -->
+        <section class="additional-info">
+            <div class="info-tabs">
+                <div class="info-tab active">Description</div>
+                <div class="info-tab">Shipping</div>
+                <div class="info-tab">Warranty</div>
+            </div>
+            
+            <div class="info-content active">
+                <p>Our premium wireless headphones deliver exceptional audio quality with deep bass and crisp highs. The ergonomic design ensures comfort during extended use, while the intuitive touch controls make operation seamless. The built-in microphone allows for clear hands-free calls.</p>
+            </div>
+            
+            <div class="info-content">
+                <p>Free standard shipping on all orders. Express shipping available at checkout. We ship worldwide with delivery times varying by location. All orders are processed within 1-2 business days.</p>
+            </div>
+            
+            <div class="info-content">
+                <p>This product comes with a 2-year manufacturer's warranty covering defects in materials and workmanship. The warranty does not cover damage caused by misuse or accidents. Proof of purchase is required for warranty claims.</p>
+            </div>
+        </section>
+        
+        <!-- Reviews Section -->
+        <section class="reviews-section">
+            <h2>Customer Reviews</h2>
+            
+            <div class="review">
+                <div class="review-header">
+                    <span class="review-author">Alex Johnson</span>
+                    <span class="review-date">March 15, 2023</span>
+                </div>
+                <div class="stars">★★★★☆</div>
+                <p>Great sound quality and comfortable to wear for hours. Battery life is impressive. Only reason for 4 stars is the touch controls can be a bit sensitive at times.</p>
+            </div>
+            
+            <div class="review">
+                <div class="review-header">
+                    <span class="review-author">Sarah Miller</span>
+                    <span class="review-date">February 28, 2023</span>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>Absolutely love these headphones! The noise cancellation works perfectly on my commute. Worth every penny.</p>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Stay updated with our latest products, exclusive offers, and more.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" class="newsletter-input" required>
+                <button type="submit" class="newsletter-button">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-column">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">TW</a>
+                    <a href="#">IG</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2023 YourBrand. All rights reserved.
+        </div>
+    </footer>
+    
+    <script>
+        // Simple tab functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.info-tab');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remove active class from all tabs and content
+                    document.querySelectorAll('.info-tab').forEach(t => t.classList.remove('active'));
+                    document.querySelectorAll('.info-content').forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked tab
+                    this.classList.add('active');
+                    
+                    // Get index of clicked tab
+                    const index = Array.from(tabs).indexOf(this);
+                    
+                    // Add active class to corresponding content
+                    document.querySelectorAll('.info-content')[index].classList.add('active');
+                });
+            });
+            
+            // Thumbnail click functionality
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+            
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    // In a real implementation, this would swap the main image src
+                    // For this demo, we'll just simulate it
+                    mainImage.src = this.src.replace('100x100', '600x400');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
